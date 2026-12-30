@@ -268,7 +268,7 @@
             ></iconify-icon>
             Liquid Accounts
           </span>
-          <Button variant="link" size="xs" href="/accounts">See All</Button>
+          <Button variant="link" size="xs" href="/accounts">View all</Button>
         </div>
 
         {#if cashAccounts.length === 0}
@@ -480,11 +480,12 @@
                   {#each categoryBreakdown as item, i}
                     <Button
                       href={categoryHref(item.tag)}
-                      variant={activeCategory?.tag === item.tag
-                        ? "secondary"
-                        : "ghost"}
+                      variant="ghost"
                       size="sm"
-                      class="w-full justify-between"
+                      class={[
+                        "w-full justify-between",
+                        activeCategory?.tag === item.tag && "bg-muted",
+                      ]}
                       onmouseenter={() => (hoveredCategoryTag = item.tag)}
                       onmouseleave={() => (hoveredCategoryTag = null)}
                     >
@@ -518,7 +519,7 @@
               <span>All tagged</span>
             {/if}
             <Button variant="link" size="xs" href="/transactions">
-              Explore →
+              Explore
             </Button>
           </div>
         </div>
@@ -584,7 +585,7 @@
         ></iconify-icon>
         Recent Transactions
       </span>
-      <Button variant="link" size="xs" href="/transactions">See All</Button>
+      <Button variant="link" size="xs" href="/transactions">View all</Button>
     </div>
 
     {#if data.transactions.length === 0}

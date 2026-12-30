@@ -61,7 +61,7 @@
                 required
               />
             </div>
-            <Button type="submit" class="w-full">Send One-Time Code</Button>
+            <Button type="submit" class="w-full">Send one-time code</Button>
           </form>
         {:else}
           <form
@@ -99,10 +99,10 @@
                 {/snippet}
               </InputOTP.Root>
             </div>
-            <Button type="submit" class="w-full">Verify & Sign In</Button>
+            <Button type="submit" class="w-full">Verify & sign in</Button>
             <Button
               type="button"
-              variant="ghost"
+              variant="link"
               size="xs"
               onclick={() => (otpSent = false)}
             >
